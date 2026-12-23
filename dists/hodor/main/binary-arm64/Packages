@@ -1,0 +1,49 @@
+Package: hodor-core
+Version: 0.1.0+52
+Architecture: all
+Maintainer: Hodor <updates@hodor.invalid>
+Installed-Size: 41
+Depends: python3, bash
+Section: misc
+Priority: optional
+Description: Hodor's commands, welcome app and system settings
+Filename: pool/main/hodor-core_0.1.0+52_all.deb
+Size: 22500
+SHA256: 37923759c461a1009cf70457b2ddc36e33a4f88b0f388b4b72f743f6b4c0d0e4
+
+Package: hodor-keyring
+Version: 0.1.0+52
+Architecture: all
+Maintainer: Hodor <updates@hodor.invalid>
+Installed-Size: 1
+Depends: ca-certificates
+Section: misc
+Priority: optional
+Description: Where Hodor's updates come from, and the key that proves they are genuine
+Filename: pool/main/hodor-keyring_0.1.0+52_all.deb
+Size: 1376
+SHA256: df4a8601e3eaa3721198c73cd516e53223a52439b181d9333e4e970ea73bbe69
+
+Package: hodor-privacy
+Version: 0.1.0+52
+Architecture: all
+Maintainer: Hodor <updates@hodor.invalid>
+Installed-Size: 3
+Section: misc
+Priority: optional
+Description: Hodor's privacy defaults and Ghost mode
+Filename: pool/main/hodor-privacy_0.1.0+52_all.deb
+Size: 2238
+SHA256: ace2b42146abe37a3b6fd617d7c9c0a2a086c1fbe1af3346b3909ffb0778ee1d
+
+Package: hodor-theme
+Version: 0.1.0+52
+Architecture: all
+Maintainer: Hodor <updates@hodor.invalid>
+Installed-Size: 3872
+Section: misc
+Priority: optional
+Description: Hodor's look: wolf emblem, wallpapers, desktop and boot screen
+Filename: pool/main/hodor-theme_0.1.0+52_all.deb
+Size: 3924264
+SHA256: 7345a1466f0bfc464b6ca64453f0327a21d2c95786026202829d52650204426b

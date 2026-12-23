@@ -1,0 +1,12 @@
+Origin: Hodor
+Label: Hodor
+Suite: hodor
+Codename: hodor
+Date: Wed, 23 Dec 2026 19:29:13 UTC
+Architectures: arm64 amd64
+Components: main
+SHA256:
+ b4cc394fb3c880682fed759793b09ce5369195fab5f23dbf50338d1a50261b73 1476 main/binary-arm64/Packages
+ 6eb9cd92d46f6fad0d0fbcfdfa14a64138b035580a9261ab0841023989b5878f 610 main/binary-arm64/Packages.gz
+ b4cc394fb3c880682fed759793b09ce5369195fab5f23dbf50338d1a50261b73 1476 main/binary-amd64/Packages
+ 6eb9cd92d46f6fad0d0fbcfdfa14a64138b035580a9261ab0841023989b5878f 610 main/binary-amd64/Packages.gz

@@ -1,0 +1,23 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA256
+
+Origin: Hodor
+Label: Hodor
+Suite: hodor
+Codename: hodor
+Date: Wed, 23 Dec 2026 19:29:13 UTC
+Architectures: arm64 amd64
+Components: main
+SHA256:
+ b4cc394fb3c880682fed759793b09ce5369195fab5f23dbf50338d1a50261b73 1476 main/binary-arm64/Packages
+ 6eb9cd92d46f6fad0d0fbcfdfa14a64138b035580a9261ab0841023989b5878f 610 main/binary-arm64/Packages.gz
+ b4cc394fb3c880682fed759793b09ce5369195fab5f23dbf50338d1a50261b73 1476 main/binary-amd64/Packages
+ 6eb9cd92d46f6fad0d0fbcfdfa14a64138b035580a9261ab0841023989b5878f 610 main/binary-amd64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iJEEARYIADkWIQQ1G64Ilye5JLxujHRvhAAur0s0ngUCaywhCRsUgAAAAAAEAA5t
+YW51MiwyLjUrMS4xMiwwLDMACgkQb4QALq9LNJ7iMAEAq4Ef2cdcXleZaU3dG8G9
+o/uzGZwsvF0Q4BV9uFzNLTIBAM+s9K6o5q1IOTurOeAQL31VTzyOh4x4BPmHqvWr
+vO4P
+=P2Y6
+-----END PGP SIGNATURE-----
