@@ -1,18 +1,18 @@
 Package: hodor-core
-Version: 0.1.0+52
+Version: 0.1.0+54
 Architecture: all
 Maintainer: Hodor <updates@hodor.invalid>
-Installed-Size: 41
+Installed-Size: 48
 Depends: python3, bash
 Section: misc
 Priority: optional
 Description: Hodor's commands, welcome app and system settings
-Filename: pool/main/hodor-core_0.1.0+52_all.deb
-Size: 22500
-SHA256: 37923759c461a1009cf70457b2ddc36e33a4f88b0f388b4b72f743f6b4c0d0e4
+Filename: pool/main/hodor-core_0.1.0+54_all.deb
+Size: 23680
+SHA256: d0297a4f1c75c214014200e93eec8079bb7e7764fa3121eaa8a36a398eb56c87
 
 Package: hodor-keyring
-Version: 0.1.0+52
+Version: 0.1.0+54
 Architecture: all
 Maintainer: Hodor <updates@hodor.invalid>
 Installed-Size: 1
@@ -20,30 +20,30 @@ Depends: ca-certificates
 Section: misc
 Priority: optional
 Description: Where Hodor's updates come from, and the key that proves they are genuine
-Filename: pool/main/hodor-keyring_0.1.0+52_all.deb
+Filename: pool/main/hodor-keyring_0.1.0+54_all.deb
 Size: 1376
-SHA256: df4a8601e3eaa3721198c73cd516e53223a52439b181d9333e4e970ea73bbe69
+SHA256: c6e60f636bcf6d84d655373b44cf5e98922609af78585cb27faaf7a3635f9e78
 
 Package: hodor-privacy
-Version: 0.1.0+52
+Version: 0.1.0+54
 Architecture: all
 Maintainer: Hodor <updates@hodor.invalid>
 Installed-Size: 3
 Section: misc
 Priority: optional
 Description: Hodor's privacy defaults and Ghost mode
-Filename: pool/main/hodor-privacy_0.1.0+52_all.deb
+Filename: pool/main/hodor-privacy_0.1.0+54_all.deb
 Size: 2238
-SHA256: ace2b42146abe37a3b6fd617d7c9c0a2a086c1fbe1af3346b3909ffb0778ee1d
+SHA256: 750d6ab7535c1385ad49158ac196c93969d44007004eec83f7bd941bab27779c
 
 Package: hodor-theme
-Version: 0.1.0+52
+Version: 0.1.0+54
 Architecture: all
 Maintainer: Hodor <updates@hodor.invalid>
 Installed-Size: 3872
 Section: misc
 Priority: optional
 Description: Hodor's look: wolf emblem, wallpapers, desktop and boot screen
-Filename: pool/main/hodor-theme_0.1.0+52_all.deb
+Filename: pool/main/hodor-theme_0.1.0+54_all.deb
 Size: 3924264
-SHA256: 7345a1466f0bfc464b6ca64453f0327a21d2c95786026202829d52650204426b
+SHA256: 1fb311729fd6b43f0f05b5ae4ca205bba6647b8360d891410dc9982d85d9d2d7
