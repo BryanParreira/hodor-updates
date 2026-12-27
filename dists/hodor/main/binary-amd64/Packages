@@ -1,49 +1,62 @@
 Package: hodor-core
-Version: 0.1.0+55
+Version: 0.1.0+67
 Architecture: all
 Maintainer: Hodor <updates@hodor.invalid>
-Installed-Size: 51
-Depends: python3, bash
+Installed-Size: 69
+Depends: python3, bash, eza, bat, fd-find, ripgrep, fzf, zoxide, hodor-desktop
 Section: misc
 Priority: optional
 Description: Hodor's commands, welcome app and system settings
-Filename: pool/main/hodor-core_0.1.0+55_all.deb
-Size: 25070
-SHA256: cd2ebf835c6af4d5f8638c8a559bcee0b2b29267bca38d2ba451c437cb219e68
+Filename: pool/main/hodor-core_0.1.0+67_all.deb
+Size: 31074
+SHA256: e17b88be03b4924ee3d77105cc935296b29c01977406222a9fed7f40794a7e02
 
-Package: hodor-keyring
-Version: 0.1.0+55
+Package: hodor-desktop
+Version: 0.1.0+67
 Architecture: all
 Maintainer: Hodor <updates@hodor.invalid>
-Installed-Size: 1
+Installed-Size: 36
+Depends: hyprland, hyprlock, hypridle, swaybg, xdg-desktop-portal-hyprland, waybar, wofi, mako-notifier, foot, network-manager-gnome, lxpolkit, grim, slurp, brightnessctl, pavucontrol, python3-gi, gir1.2-gtk-4.0, gir1.2-gtk4layershell-1.0, libgtk4-layer-shell0, fonts-font-awesome, playerctl, zsh, zsh-autosuggestions, zsh-syntax-highlighting, fonts-powerline, btop, cliphist, wl-clipboard, gammastep, libnotify-bin
+Section: misc
+Priority: optional
+Description: Hodor's desktop: Hyprland with a bar, app menu, lock screen and login entry
+Filename: pool/main/hodor-desktop_0.1.0+67_all.deb
+Size: 16424
+SHA256: c382bfa36aabedf5b9f472fdc9c4e4a82f1349c3e7a7bdc3d64cb5a5176ef456
+
+Package: hodor-keyring
+Version: 0.1.0+67
+Architecture: all
+Maintainer: Hodor <updates@hodor.invalid>
+Installed-Size: 2
 Depends: ca-certificates
 Section: misc
 Priority: optional
 Description: Where Hodor's updates come from, and the key that proves they are genuine
-Filename: pool/main/hodor-keyring_0.1.0+55_all.deb
-Size: 1376
-SHA256: 74b848dfc840dab505a36eaa6f2fe6f4dd8a203f7e1bef8d516d505862167adc
+Filename: pool/main/hodor-keyring_0.1.0+67_all.deb
+Size: 1758
+SHA256: d1bf8cf27069b54aa952cf612bf3acaa2907bdc81ae407a9a1aeb0d4d0bdc060
 
 Package: hodor-privacy
-Version: 0.1.0+55
+Version: 0.1.0+67
 Architecture: all
 Maintainer: Hodor <updates@hodor.invalid>
 Installed-Size: 3
 Section: misc
 Priority: optional
 Description: Hodor's privacy defaults and Ghost mode
-Filename: pool/main/hodor-privacy_0.1.0+55_all.deb
+Filename: pool/main/hodor-privacy_0.1.0+67_all.deb
 Size: 2238
-SHA256: 19de994170f949ad7fb63dfdf3e2c23c01aa533aa5f47c309b50ebcb166ba585
+SHA256: 6d5949a1bd4b464ec5369e79d740fa5afbe3f43a65528a410723b3ad23dbf132
 
 Package: hodor-theme
-Version: 0.1.0+55
+Version: 0.1.0+67
 Architecture: all
 Maintainer: Hodor <updates@hodor.invalid>
-Installed-Size: 3874
+Installed-Size: 5096
 Section: misc
 Priority: optional
 Description: Hodor's look: wolf emblem, wallpapers, desktop and boot screen
-Filename: pool/main/hodor-theme_0.1.0+55_all.deb
-Size: 3924812
-SHA256: 16b2c47b1eedf70dfadc34c7bf6dfabbc26f60b5279aea718fd961e7efb824d0
+Filename: pool/main/hodor-theme_0.1.0+67_all.deb
+Size: 5142880
+SHA256: d84d65cf603a4376d2fee16a0fee7ace9a9769d9c2b89ad6affc56ec05775d15
