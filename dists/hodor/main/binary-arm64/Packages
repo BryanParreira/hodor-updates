@@ -1,31 +1,31 @@
 Package: hodor-core
-Version: 0.1.0+78
+Version: 0.1.0+90
 Architecture: all
 Maintainer: Hodor <updates@hodor.invalid>
-Installed-Size: 82
+Installed-Size: 85
 Depends: python3, bash, eza, bat, fd-find, ripgrep, fzf, zoxide, webext-ublock-origin-firefox, hodor-desktop
 Section: misc
 Priority: optional
 Description: Hodor's commands, welcome app and system settings
-Filename: pool/main/hodor-core_0.1.0+78_all.deb
-Size: 36838
-SHA256: b68c9f79cd78d5f94de4f7ed15c4eeeee4a6b9b79487fc89f10fe9dbb0503529
+Filename: pool/main/hodor-core_0.1.0+90_all.deb
+Size: 37938
+SHA256: 403f1ffe14b750b16e8691206216b381fbec09417f8ae2c8d7739603c8b9d476
 
 Package: hodor-desktop
-Version: 0.1.0+78
+Version: 0.1.0+90
 Architecture: all
 Maintainer: Hodor <updates@hodor.invalid>
-Installed-Size: 71
-Depends: hyprland, greetd, cage, wlr-randr, hyprlock, hypridle, swaybg, xdg-desktop-portal-hyprland, waybar, wofi, mako-notifier, foot, network-manager-gnome, lxpolkit, grim, slurp, brightnessctl, pavucontrol, python3-gi, gir1.2-gtk-4.0, gir1.2-gtk4layershell-1.0, libgtk4-layer-shell0, hyprland-guiutils, gir1.2-adw-1, udiskie, xdg-desktop-portal-gtk, gnome-control-center, fonts-font-awesome, playerctl, zsh, zsh-autosuggestions, zsh-syntax-highlighting, fonts-powerline, btop, cliphist, wl-clipboard, gammastep, libnotify-bin
+Installed-Size: 2801
+Depends: labwc, wlrctl, tmux, tealdeer, xdg-desktop-portal-wlr, fonts-inter, hyprland, greetd, cage, wlr-randr, hyprlock, hypridle, swaybg, xdg-desktop-portal-hyprland, waybar, wofi, mako-notifier, foot, network-manager-gnome, lxpolkit, grim, slurp, brightnessctl, python3-gi, gir1.2-gtk-4.0, gir1.2-gtk4layershell-1.0, libgtk4-layer-shell0, hyprland-guiutils, gir1.2-adw-1, udiskie, xdg-desktop-portal-gtk, gnome-control-center, fonts-font-awesome, playerctl, pipewire-bin, wireplumber, xdg-user-dirs, zsh, zsh-autosuggestions, zsh-syntax-highlighting, fonts-powerline, btop, cliphist, wl-clipboard, gammastep, libnotify-bin
 Section: misc
 Priority: optional
-Description: Hodor's desktop: Hyprland with a bar, app menu, lock screen and login entry
-Filename: pool/main/hodor-desktop_0.1.0+78_all.deb
-Size: 29564
-SHA256: 5e4c2e927756d908985da51036488fcf7d3dbd0d41031b16390734e0a4fd63b3
+Description: Hodor's desktop: windows, dock, bar, lock screen and login entry
+Filename: pool/main/hodor-desktop_0.1.0+90_all.deb
+Size: 1701338
+SHA256: 6454ee2844fc2c44aa35836ddc68867c6015cdcf33b481025dec9a84f84be4b6
 
 Package: hodor-keyring
-Version: 0.1.0+78
+Version: 0.1.0+90
 Architecture: all
 Maintainer: Hodor <updates@hodor.invalid>
 Installed-Size: 2
@@ -33,30 +33,30 @@ Depends: ca-certificates
 Section: misc
 Priority: optional
 Description: Where Hodor's updates come from, and the key that proves they are genuine
-Filename: pool/main/hodor-keyring_0.1.0+78_all.deb
+Filename: pool/main/hodor-keyring_0.1.0+90_all.deb
 Size: 1764
-SHA256: 1f6ecae12083e36e1d742176a855e296e8f9a8a38a9ffe9015b96e4e1267ea97
+SHA256: 35f2452d20fef3950172ec7f86847640ffacfbd846586183101dc1e5e1dcc36f
 
 Package: hodor-privacy
-Version: 0.1.0+78
+Version: 0.1.0+90
 Architecture: all
 Maintainer: Hodor <updates@hodor.invalid>
 Installed-Size: 3
 Section: misc
 Priority: optional
 Description: Hodor's privacy defaults and Ghost mode
-Filename: pool/main/hodor-privacy_0.1.0+78_all.deb
-Size: 2406
-SHA256: b0e4c37b80701f2f4dffe145a101b7438721d36a6ccc879d65afd4be507271a8
+Filename: pool/main/hodor-privacy_0.1.0+90_all.deb
+Size: 2408
+SHA256: 5872fb5cdda6634704ccf5e4cc9a4a1f00c08e57ea2bedb51fe27d0c5ef2ab63
 
 Package: hodor-theme
-Version: 0.1.0+78
+Version: 0.1.0+90
 Architecture: all
 Maintainer: Hodor <updates@hodor.invalid>
 Installed-Size: 5096
 Section: misc
 Priority: optional
 Description: Hodor's look: wolf emblem, wallpapers, desktop and boot screen
-Filename: pool/main/hodor-theme_0.1.0+78_all.deb
-Size: 5142886
-SHA256: 7abc3d5d9eb87942ca210b1614b04592b265bf5952d9a522948c92d29db8358e
+Filename: pool/main/hodor-theme_0.1.0+90_all.deb
+Size: 5143068
+SHA256: 3614914af2ca27058bc6e4bd5c05af4374ae1878b6986cd0234a70e0da66befc
