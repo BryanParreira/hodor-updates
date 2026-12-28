@@ -1,5 +1,5 @@
 Package: hodor-core
-Version: 0.1.0+106
+Version: 0.1.0+109
 Architecture: all
 Maintainer: Hodor <updates@hodor.invalid>
 Installed-Size: 115
@@ -8,25 +8,25 @@ Recommends: wireshark, tshark, tcpdump, nmap, ncat, netcat-openbsd, socat, massc
 Section: misc
 Priority: optional
 Description: Hodor's commands, welcome app and system settings
-Filename: pool/main/hodor-core_0.1.0+106_all.deb
-Size: 50778
-SHA256: c0041bcc00415245e705cc63d9e483d2220db03062bbaa05ede1adadbbf5b132
+Filename: pool/main/hodor-core_0.1.0+109_all.deb
+Size: 50936
+SHA256: db570d00e52e3714d05cf21eaddf58170b066f83abc25cd2267c2636193546f3
 
 Package: hodor-desktop
-Version: 0.1.0+106
+Version: 0.1.0+109
 Architecture: all
 Maintainer: Hodor <updates@hodor.invalid>
-Installed-Size: 3061
-Depends: labwc, wlrctl, tmux, tealdeer, xdg-desktop-portal-wlr, fonts-inter, hyprland, greetd, cage, wlr-randr, hyprlock, hypridle, swaybg, xdg-desktop-portal-hyprland, waybar, wofi, mako-notifier, foot, network-manager-gnome, lxpolkit, grim, slurp, brightnessctl, bubblewrap, python3-nautilus, showtime, python3-gi, gir1.2-gtk-4.0, gir1.2-gtk4layershell-1.0, libgtk4-layer-shell0, hyprland-guiutils, gir1.2-adw-1, udiskie, xdg-desktop-portal-gtk, gnome-control-center, fonts-font-awesome, playerctl, pipewire-bin, wireplumber, xdg-user-dirs, zsh, zsh-autosuggestions, zsh-syntax-highlighting, fonts-powerline, btop, cliphist, wl-clipboard, gammastep, libnotify-bin
+Installed-Size: 3777
+Depends: labwc, wlrctl, tmux, tealdeer, xdg-desktop-portal-wlr, fonts-inter, hyprland, greetd, cage, wlr-randr, gtklock, hyprlock, hypridle, swaybg, xdg-desktop-portal-hyprland, waybar, wofi, mako-notifier, foot, network-manager-gnome, lxpolkit, grim, slurp, brightnessctl, bubblewrap, python3-nautilus, showtime, python3-gi, gir1.2-gtk-4.0, gir1.2-gtk4layershell-1.0, libgtk4-layer-shell0, hyprland-guiutils, gir1.2-adw-1, udiskie, xdg-desktop-portal-gtk, gnome-control-center, fonts-font-awesome, playerctl, pipewire-bin, wireplumber, xdg-user-dirs, zsh, zsh-autosuggestions, zsh-syntax-highlighting, fonts-powerline, btop, cliphist, wl-clipboard, gammastep, libnotify-bin
 Section: misc
 Priority: optional
 Description: Hodor's desktop: windows, dock, bar, lock screen and login entry
-Filename: pool/main/hodor-desktop_0.1.0+106_all.deb
-Size: 1899886
-SHA256: b479fbfef208e705a37416aa2e97520932be39e35ba02ef480fc337346db9a91
+Filename: pool/main/hodor-desktop_0.1.0+109_all.deb
+Size: 1914286
+SHA256: 572ee37932709f409198e2f9567c25d1efe7a83ee193c4dc45558dc8d934de42
 
 Package: hodor-keyring
-Version: 0.1.0+106
+Version: 0.1.0+109
 Architecture: all
 Maintainer: Hodor <updates@hodor.invalid>
 Installed-Size: 2
@@ -34,12 +34,12 @@ Depends: ca-certificates
 Section: misc
 Priority: optional
 Description: Where Hodor's updates come from, and the key that proves they are genuine
-Filename: pool/main/hodor-keyring_0.1.0+106_all.deb
+Filename: pool/main/hodor-keyring_0.1.0+109_all.deb
 Size: 1766
-SHA256: 4fc7595901e1628466aca1232c1106e9e15ae6671fda8b7b2313e403d1939042
+SHA256: 462b3ef628377b5328b8bd680de1cd27d8ac95e132cc667f6b90ebf23e4a5ff0
 
 Package: hodor-privacy
-Version: 0.1.0+106
+Version: 0.1.0+109
 Architecture: all
 Maintainer: Hodor <updates@hodor.invalid>
 Installed-Size: 9
@@ -47,18 +47,18 @@ Depends: tor, nftables
 Section: misc
 Priority: optional
 Description: Hodor's privacy defaults, privacy switch and Ghost mode
-Filename: pool/main/hodor-privacy_0.1.0+106_all.deb
+Filename: pool/main/hodor-privacy_0.1.0+109_all.deb
 Size: 5130
-SHA256: 50da40ec195fd5ae02576d693d5318a56a8f8951fc8e6548b349abdf6ed3a868
+SHA256: c596eb7bda3db032cb55b3af1493964a513b46a0179b8d6c9c654c59324762ef
 
 Package: hodor-theme
-Version: 0.1.0+106
+Version: 0.1.0+109
 Architecture: all
 Maintainer: Hodor <updates@hodor.invalid>
 Installed-Size: 5096
 Section: misc
 Priority: optional
 Description: Hodor's look: wolf emblem, wallpapers, desktop and boot screen
-Filename: pool/main/hodor-theme_0.1.0+106_all.deb
+Filename: pool/main/hodor-theme_0.1.0+109_all.deb
 Size: 5143068
-SHA256: 9bd48b08b821109c58fa8e454b97f6c1c75f6dd3b2a2152574bfc8b59da5d920
+SHA256: 5051f00ff0f0b33cc7f114241916129ebb87c9da9eae3e68c308b6f73dfa71e4
