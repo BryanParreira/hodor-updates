@@ -5,19 +5,19 @@ Origin: Hodor
 Label: Hodor
 Suite: hodor
 Codename: hodor
-Date: Mon, 28 Dec 2026 08:01:05 UTC
+Date: Mon, 28 Dec 2026 18:23:25 UTC
 Architectures: arm64 amd64
 Components: main
 SHA256:
- 60da8b84c9fda4ac748627fe068bbce8c21800414e70587fa1b7609462e765a8 2560 main/binary-arm64/Packages
- bf37c5b5bf3a15fd148186446d8b6962e90b9f4d6f08621d4cabb4c17de92e5c 1088 main/binary-arm64/Packages.gz
- 60da8b84c9fda4ac748627fe068bbce8c21800414e70587fa1b7609462e765a8 2560 main/binary-amd64/Packages
- bf37c5b5bf3a15fd148186446d8b6962e90b9f4d6f08621d4cabb4c17de92e5c 1088 main/binary-amd64/Packages.gz
+ 93b9d73b005c421e5ae7981618b24a80342d6e56c2ae581161d56cce40501fc7 3388 main/binary-arm64/Packages
+ d6bb1d69609c7716f895b9d78faa16030ab66ec9b217827e124245016a300d9c 1533 main/binary-arm64/Packages.gz
+ 93b9d73b005c421e5ae7981618b24a80342d6e56c2ae581161d56cce40501fc7 3388 main/binary-amd64/Packages
+ d6bb1d69609c7716f895b9d78faa16030ab66ec9b217827e124245016a300d9c 1533 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iJEEARYIADkWIQQ1G64Ilye5JLxujHRvhAAur0s0ngUCazIXQRsUgAAAAAAEAA5t
-YW51MiwyLjUrMS4xMiwwLDMACgkQb4QALq9LNJ4DygEAl89gMAu6gqa8ckVcjLoo
-6H3DatPacGkqS0u8wui/NMsA/ipkfqaPOcWk6a9yI4k70EojzbCZWWWWHWC79asC
-JOQJ
-=jVud
+iJEEARYIADkWIQQ1G64Ilye5JLxujHRvhAAur0s0ngUCazKpHRsUgAAAAAAEAA5t
+YW51MiwyLjUrMS4xMiwwLDMACgkQb4QALq9LNJ78EwEA8GPrDvCU+CXFWoilbUNI
+IHVxgNZDs2B+wEqrl6SzFwUA/i/QT71ZCMBTktoO+qmFHZuFyDx+Wa/uYq0VpSeK
+LygH
+=L7OO
 -----END PGP SIGNATURE-----
