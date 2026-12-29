@@ -1,5 +1,5 @@
 Package: hodor-core
-Version: 0.1.0+109
+Version: 0.1.0+110
 Architecture: all
 Maintainer: Hodor <updates@hodor.invalid>
 Installed-Size: 115
@@ -8,12 +8,12 @@ Recommends: wireshark, tshark, tcpdump, nmap, ncat, netcat-openbsd, socat, massc
 Section: misc
 Priority: optional
 Description: Hodor's commands, welcome app and system settings
-Filename: pool/main/hodor-core_0.1.0+109_all.deb
+Filename: pool/main/hodor-core_0.1.0+110_all.deb
 Size: 50936
-SHA256: db570d00e52e3714d05cf21eaddf58170b066f83abc25cd2267c2636193546f3
+SHA256: 078e28fb9b725eb1ce697bb630ed44d5f616f0b43f8dd8d337a6570785ca9780
 
 Package: hodor-desktop
-Version: 0.1.0+109
+Version: 0.1.0+110
 Architecture: all
 Maintainer: Hodor <updates@hodor.invalid>
 Installed-Size: 3777
@@ -21,12 +21,12 @@ Depends: labwc, wlrctl, tmux, tealdeer, xdg-desktop-portal-wlr, fonts-inter, hyp
 Section: misc
 Priority: optional
 Description: Hodor's desktop: windows, dock, bar, lock screen and login entry
-Filename: pool/main/hodor-desktop_0.1.0+109_all.deb
-Size: 1914286
-SHA256: 572ee37932709f409198e2f9567c25d1efe7a83ee193c4dc45558dc8d934de42
+Filename: pool/main/hodor-desktop_0.1.0+110_all.deb
+Size: 1917196
+SHA256: 0bf4ecbb2896eba8d409593d9f2c765389c865d62faee9385227f95eacc3b604
 
 Package: hodor-keyring
-Version: 0.1.0+109
+Version: 0.1.0+110
 Architecture: all
 Maintainer: Hodor <updates@hodor.invalid>
 Installed-Size: 2
@@ -34,12 +34,12 @@ Depends: ca-certificates
 Section: misc
 Priority: optional
 Description: Where Hodor's updates come from, and the key that proves they are genuine
-Filename: pool/main/hodor-keyring_0.1.0+109_all.deb
+Filename: pool/main/hodor-keyring_0.1.0+110_all.deb
 Size: 1766
-SHA256: 462b3ef628377b5328b8bd680de1cd27d8ac95e132cc667f6b90ebf23e4a5ff0
+SHA256: 3e8fd6ee36b7aa750824d6d69d73d52d15f376a9e3d582eacf263dda4b06c7fe
 
 Package: hodor-privacy
-Version: 0.1.0+109
+Version: 0.1.0+110
 Architecture: all
 Maintainer: Hodor <updates@hodor.invalid>
 Installed-Size: 9
@@ -47,18 +47,18 @@ Depends: tor, nftables
 Section: misc
 Priority: optional
 Description: Hodor's privacy defaults, privacy switch and Ghost mode
-Filename: pool/main/hodor-privacy_0.1.0+109_all.deb
+Filename: pool/main/hodor-privacy_0.1.0+110_all.deb
 Size: 5130
-SHA256: c596eb7bda3db032cb55b3af1493964a513b46a0179b8d6c9c654c59324762ef
+SHA256: 632907fa7117429e2faf3daccd332d456cc7367dd1f61cafd29faa216255a144
 
 Package: hodor-theme
-Version: 0.1.0+109
+Version: 0.1.0+110
 Architecture: all
 Maintainer: Hodor <updates@hodor.invalid>
 Installed-Size: 5096
 Section: misc
 Priority: optional
 Description: Hodor's look: wolf emblem, wallpapers, desktop and boot screen
-Filename: pool/main/hodor-theme_0.1.0+109_all.deb
+Filename: pool/main/hodor-theme_0.1.0+110_all.deb
 Size: 5143068
-SHA256: 5051f00ff0f0b33cc7f114241916129ebb87c9da9eae3e68c308b6f73dfa71e4
+SHA256: fffcf01829d68115b97ca476333df23820f6b2235688bfafb4f5f3120cf41f0d
