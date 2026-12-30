@@ -1,32 +1,32 @@
 Package: hodor-core
-Version: 0.1.0+120
+Version: 0.1.0+134
 Architecture: all
 Maintainer: Hodor <updates@hodor.invalid>
-Installed-Size: 165
+Installed-Size: 170
 Depends: python3, bash, grc, eza, bat, fd-find, ripgrep, fzf, zoxide, webext-ublock-origin-firefox, iproute2, nftables, hodor-desktop
 Recommends: wireshark, tshark, tcpdump, nmap, ncat, netcat-openbsd, socat, masscan, hping3, traceroute, mtr-tiny, whois, bind9-dnsutils, dnsrecon, nbtscan, smbclient, sslscan, bettercap, ettercap-graphical, sqlmap, hydra, wfuzz, ffuf, gobuster, dirb, john, hashcat, aircrack-ng, binwalk, yara, ghex, steghide, foremost, testdisk, sleuthkit, autopsy, lynis, rkhunter, clamav, tor, proxychains4, openvpn, wireguard-tools, whatweb, wafw00f, dirsearch, testssl.sh, arp-scan, netdiscover, nethogs, iftop, smbmap, snmp, python3-scapy, python3-impacket, dnsenum, fierce, medusa, ncrack, hashid, crunch, cewl, fcrackzip, pdfcrack, reaver, hcxtools, gdb, strace, ltrace, checksec, python3-ropgadget, libimage-exiftool-perl, sqlitebrowser, debsums
 Section: misc
 Priority: optional
 Description: Hodor's commands, welcome app and system settings
-Filename: pool/main/hodor-core_0.1.0+120_all.deb
-Size: 69726
-SHA256: 775fd247501822fe3360faa15785c4927d6b0e1cef7cfc32741afd37811fb116
+Filename: pool/main/hodor-core_0.1.0+134_all.deb
+Size: 73740
+SHA256: 8f4d41ef3bebf11a87d8b51154b2b414f41248fcc5f8209c36e8e8a627f445db
 
 Package: hodor-desktop
-Version: 0.1.0+120
+Version: 0.1.0+134
 Architecture: all
 Maintainer: Hodor <updates@hodor.invalid>
-Installed-Size: 4506
+Installed-Size: 4521
 Depends: labwc, wlrctl, tmux, tealdeer, xdg-desktop-portal-wlr, fonts-inter, hyprland, greetd, cage, wlr-randr, gtklock, hyprlock, hypridle, swaybg, xdg-desktop-portal-hyprland, waybar, wofi, mako-notifier, foot, network-manager-gnome, lxpolkit, grim, slurp, brightnessctl, bubblewrap, python3-nautilus, showtime, python3-gi, gir1.2-gtk-4.0, gir1.2-gtk4layershell-1.0, libgtk4-layer-shell0, hyprland-guiutils, gir1.2-adw-1, udiskie, xdg-desktop-portal-gtk, gnome-control-center, fonts-font-awesome, playerctl, pipewire-bin, wireplumber, xdg-user-dirs, zsh, zsh-autosuggestions, zsh-syntax-highlighting, fonts-powerline, btop, cliphist, wl-clipboard, gammastep, libnotify-bin
 Section: misc
 Priority: optional
 Description: Hodor's desktop: windows, dock, bar, lock screen and login entry
-Filename: pool/main/hodor-desktop_0.1.0+120_all.deb
-Size: 1941184
-SHA256: a5102c8fbb21312f14620c764d15986696f542b691044d6fa8e37f0ba73aea23
+Filename: pool/main/hodor-desktop_0.1.0+134_all.deb
+Size: 1948030
+SHA256: 51a45ff37f5e2d91506e9c6d6037e5e16b3fb7c62b62f3dab9f57399fc5bf7a3
 
 Package: hodor-keyring
-Version: 0.1.0+120
+Version: 0.1.0+134
 Architecture: all
 Maintainer: Hodor <updates@hodor.invalid>
 Installed-Size: 2
@@ -34,12 +34,12 @@ Depends: ca-certificates
 Section: misc
 Priority: optional
 Description: Where Hodor's updates come from, and the key that proves they are genuine
-Filename: pool/main/hodor-keyring_0.1.0+120_all.deb
-Size: 1766
-SHA256: 6a024b4025c7f8604e42dac6510f89b8f8cc2abb40113c066bbadb8520604950
+Filename: pool/main/hodor-keyring_0.1.0+134_all.deb
+Size: 1764
+SHA256: 6df65a8bae3c92cca0457df1bedd34c16450585515bd50915775fdd20f36d161
 
 Package: hodor-privacy
-Version: 0.1.0+120
+Version: 0.1.0+134
 Architecture: all
 Maintainer: Hodor <updates@hodor.invalid>
 Installed-Size: 9
@@ -47,18 +47,18 @@ Depends: tor, nftables
 Section: misc
 Priority: optional
 Description: Hodor's privacy defaults, privacy switch and Ghost mode
-Filename: pool/main/hodor-privacy_0.1.0+120_all.deb
+Filename: pool/main/hodor-privacy_0.1.0+134_all.deb
 Size: 5312
-SHA256: 3c52a4374731b78c8f196ec1ae95d8c1b1a878efe128a064928ad0f2ae448c51
+SHA256: ac9eee2fd3aa147d890e4c192867763cf331dca7b57eb37e90fdeec68b9f2e1e
 
 Package: hodor-theme
-Version: 0.1.0+120
+Version: 0.1.0+134
 Architecture: all
 Maintainer: Hodor <updates@hodor.invalid>
-Installed-Size: 5458
+Installed-Size: 5505
 Section: misc
 Priority: optional
 Description: Hodor's look: wolf emblem, wallpapers, desktop and boot screen
-Filename: pool/main/hodor-theme_0.1.0+120_all.deb
-Size: 5494468
-SHA256: e838b61276ab58b598e3048e34df8325f6f4f2eefd4dcac104ecde5159fb5322
+Filename: pool/main/hodor-theme_0.1.0+134_all.deb
+Size: 5526430
+SHA256: 864c2962d05553edb2cf0d4b8a280df2da29a452b1604e64bddd205b691ce38c
